@@ -138,8 +138,7 @@ const pokemons = [
 }
 
 ]
-
- const pokemon = [
+
 
  ];
 
